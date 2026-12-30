@@ -1,87 +1,87 @@
-# 👋 Hey, I'm Anupam Sharma!
+# 👋 Hi, I'm Anupam Sharma
 
-### 💻 Java Backend Developer | Software Engineer
+### Java Backend Developer | Software Engineer ☕
 
-Building backend applications, exploring distributed systems, and solving challenging engineering problems.
+Building reliable backend applications and exploring scalable software architecture.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;DSA+%26+Problem+Solving;Exploring+System+Design](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;DSA+%26+Problem+Solving;Exploring+System+Design)" />
-\</p>
-
----
-
-## 🚀 About Me
-
-- 👨‍💻 Software Engineer with 2 years of professional experience.
-- ☕ Working with Java and Spring Boot.
-- 🏗️ Interested in Microservices and Distributed Systems.
-- 🧠 Passionate about Data Structures & Algorithms.
-- ⚙️ Exploring Low-Level Design and High-Level Design.
-- 📚 Continuously learning and improving my engineering skills.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/Anupamsharma32)
 
 ---
 
-## 🛠️ Tech Stack
+## 💫 About Me
 
-**Languages**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,cpp](https://skillicons.dev/icons?i=java,cpp)" />
-\</p>
-
-**Backend Development**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" /> \</p>
-
-**Database & Tools**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,git,github,linux,docker,postman](https://skillicons.dev/icons?i=postgres,git,github,linux,docker,postman)" />
-\</p>
+- 💻 Software Engineer with 2 years of professional experience.
+- ☕ Focused on Java and Spring Boot development.
+- 🏗️ Exploring Microservices and Distributed Systems.
+- 🧠 Solving Data Structures and Algorithms problems.
+- ⚙️ Learning System Design, Design Patterns and SOLID principles.
+- 🚀 Passionate about writing clean, maintainable and scalable code.
 
 ---
 
-## 🧩 Areas of Interest
+## 🧰 Tech Stack
 
-- Java Concurrency & Multithreading
-- Spring Boot & REST APIs
+| Category | Technologies |
+|---|---|
+| Languages | Java, C++, SQL |
+| Backend | Spring Boot, REST APIs |
+| Architecture | Microservices, API Gateway |
+| Database | PostgreSQL |
+| Tools | Git, GitHub, Linux, Docker, Postman |
+| Computer Science | DSA, OOP, LLD, HLD |
+
+### ⚡ Technologies I Work With
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 🧠 Currently Exploring
+
+- Java Concurrency and Multithreading
+- Advanced Spring Boot
 - Microservices Architecture
-- Object-Oriented Programming
-- Design Patterns & SOLID Principles
-- System Design (LLD & HLD)
-- Database Design & SQL
-- Data Structures & Algorithms
+- Low-Level Design and Design Patterns
+- High-Level System Design
+- Distributed Systems
 
 ---
 
-## 📊 GitHub Statistics
+## 📌 Featured Projects
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Anupamsharma32&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Anupamsharma32\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Anupamsharma32&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Anupamsharma32\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+> My personal engineering projects will be showcased here.
 
----
-
-## 🔥 Contribution Streak
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=Anupamsharma32&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=Anupamsharma32\&theme=tokyonight\&hide_border=true)" /> \</p>
+- ♟️ **Chess Application** — Backend development and game management.
+- ☕ **Java Multithreading** — Exploring concurrency, synchronization and thread pools.
+- 🏗️ **System Design** — Practicing scalable architecture and design patterns.
 
 ---
 
-## 🤝 Connect With Me
+## 📈 GitHub Analytics
 
-\<p>
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-\</a>
-\<a href="mailto\:YOUR_EMAIL">
-\<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
-\</a>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anupamsharma32&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anupamsharma32&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; ⭐ \<b>Code. Learn. Build. Repeat.\</b> 🚀
-\</p>
+## 🤝 Let's Connect
+
+I'm always interested in discussing backend engineering, system design and interesting software projects.
+
+📍 Bengaluru, India
+
+- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
+- 📧 [Email](mailto:YOUR_EMAIL)
+- 🐙 [GitHub](https://github.com/Anupamsharma32)
+
+---
+
+### 💡 Code. Learn. Build. Repeat. 🚀
