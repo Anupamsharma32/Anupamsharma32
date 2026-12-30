@@ -1,87 +1,86 @@
 # 👋 Hi, I'm Anupam Sharma
 
-### Java Backend Developer | Software Engineer ☕
+### 💻 Software Engineer | Java Backend Developer
 
-Building reliable backend applications and exploring scalable software architecture.
+**Building robust, scalable and maintainable backend systems.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/Anupamsharma32)
-
----
-
-## 💫 About Me
-
-- 💻 Software Engineer with 2 years of professional experience.
-- ☕ Focused on Java and Spring Boot development.
-- 🏗️ Exploring Microservices and Distributed Systems.
-- 🧠 Solving Data Structures and Algorithms problems.
-- ⚙️ Learning System Design, Design Patterns and SOLID principles.
-- 🚀 Passionate about writing clean, maintainable and scalable code.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anupam-sharma-10667b210/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anupamshubhamdeoria@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anupamsharma32)
+[![Phone](https://img.shields.io/badge/Phone-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+918081708271)
 
 ---
 
-## 🧰 Tech Stack
+## 👨‍💻 Professional Profile
 
-| Category | Technologies |
+- 💼 Software Engineer with **2 years of professional experience**.
+- ☕ Backend development using **Java and Spring Boot**.
+- 🏗️ Experienced in backend application development and REST API integration.
+- 🔐 Knowledge of authentication, authorization and API Gateway.
+- 🧩 Strong foundation in Object-Oriented Programming and SOLID principles.
+- ⚙️ Focused on clean code, maintainability and software design.
+- 🧠 Strong interest in Data Structures, Algorithms and Problem Solving.
+- 🏛️ Familiar with Low-Level Design, High-Level Design and Microservices Architecture.
+
+---
+
+## ⚡ Technical Skills
+
+### 💻 Programming Languages
+
+[![My Skills](https://skillicons.dev/icons?i=java,cpp&theme=dark)](https://skillicons.dev)
+
+### ☕ Backend Development
+
+[![My Skills](https://skillicons.dev/icons?i=spring,maven&theme=dark)](https://skillicons.dev)
+
+### 🗄️ Database
+
+[![My Skills](https://skillicons.dev/icons?i=postgres,redis&theme=dark)](https://skillicons.dev)
+
+### 🛠️ Development Tools & Platforms
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,linux,docker,jenkins,postman&theme=dark)](https://skillicons.dev)
+
+---
+
+## 🏛️ Core Engineering Competencies
+
+| Domain | Skills |
 |---|---|
-| Languages | Java, C++, SQL |
-| Backend | Spring Boot, REST APIs |
+| Backend Engineering | Java, Spring Boot, REST APIs |
 | Architecture | Microservices, API Gateway |
-| Database | PostgreSQL |
-| Tools | Git, GitHub, Linux, Docker, Postman |
-| Computer Science | DSA, OOP, LLD, HLD |
-
-### ⚡ Technologies I Work With
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+| Security | OAuth 2.0, Authentication, Authorization |
+| Design | OOP, SOLID, Design Patterns, LLD |
+| System Design | Scalability, Distributed Systems, HLD |
+| Problem Solving | DSA, Algorithms, C++ |
+| Database | SQL, PostgreSQL |
+| Development | Git, Maven, Docker, Linux |
 
 ---
 
-## 🧠 Currently Exploring
+## 📊 GitHub Statistics
 
-- Java Concurrency and Multithreading
-- Advanced Spring Boot
-- Microservices Architecture
-- Low-Level Design and Design Patterns
-- High-Level System Design
-- Distributed Systems
-
----
-
-## 📌 Featured Projects
-
-> My personal engineering projects will be showcased here.
-
-- ♟️ **Chess Application** — Backend development and game management.
-- ☕ **Java Multithreading** — Exploring concurrency, synchronization and thread pools.
-- 🏗️ **System Design** — Practicing scalable architecture and design patterns.
-
----
-
-## 📈 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anupamsharma32&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anupamsharma32&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anupamsharma32&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-I'm always interested in discussing backend engineering, system design and interesting software projects.
+**Have an interesting engineering opportunity or want to connect? Feel free to reach out.**
 
-📍 Bengaluru, India
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anupam_Sharma-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/anupam-sharma-10667b210/)
 
-- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
-- 📧 [Email](mailto:YOUR_EMAIL)
-- 🐙 [GitHub](https://github.com/Anupamsharma32)
+[![Gmail](https://img.shields.io/badge/Gmail-anupamshubhamdeoria%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anupamshubhamdeoria@gmail.com)
+
+[![Phone](https://img.shields.io/badge/Phone-%2B91_8081708271-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+918081708271)
 
 ---
 
-### 💡 Code. Learn. Build. Repeat. 🚀
+<p align="center">
+
+### ⭐ Engineering with purpose. Building with passion. 🚀
+
+</p>
