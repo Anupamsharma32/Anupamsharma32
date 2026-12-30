@@ -13,7 +13,7 @@
 
 ## 👨‍💻 Professional Profile
 
-- 💼 Software Engineer with **2 years of professional experience**.
+- 💼 Software Engineer with **2+  years of professional experience**.
 - ☕ Backend development using **Java and Spring Boot**.
 - 🏗️ Experienced in backend application development and REST API integration.
 - 🔐 Knowledge of authentication, authorization and API Gateway.
