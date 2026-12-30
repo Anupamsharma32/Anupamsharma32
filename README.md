@@ -20,7 +20,7 @@
 - 🧩 Strong foundation in Object-Oriented Programming and SOLID principles.
 - ⚙️ Focused on clean code, maintainability and software design.
 - 🧠 Strong interest in Data Structures, Algorithms and Problem Solving.
-- 🏛️ Familiar with Low-Level Design, High-Level Design and Microservices Architecture.
+- 🏛️ Strong understanding of Low-Level Design, High-Level Design, Microservices Architecture and Distributed Systems.
 
 ---
 
